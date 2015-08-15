@@ -4,10 +4,10 @@
 `$ sudo /__dmc/_dmc.sh /tmp/Container1.dmc create`
  
 `----- CREATE NEW CryptoContainer ---------------------`
-`You start to CREATE dm-crypt container. Continue (Yes/No)? Yes`
+`You start to CREATE dm-crypt container. Continue (Yes/No)? **Yes**`
 `OK, continue...`
-`Enter internal volume label for new container: My_Container`
-`Enter volume size (1048576, 1024K, 100M, 2G): 20M`
+`Enter internal volume label for new container: **My_Container**`
+`Enter volume size (1048576, 1024K, 100M, 2G): **20M**`
 `Supported filesystems on your machine:`
 `----------------------------------------------------------------------------------------------`
 `-rwxr-xr-x. 1 root root 337804 июн 23 17:53 /sbin/mkfs.btrfs`
@@ -24,12 +24,12 @@
 `lrwxrwxrwx. 1 root root      8 ноя 14  2014 /sbin/mkfs.vfat -> mkfs.fat`
 `-rwxr-xr-x. 1 root root 403540 авг 19  2014 /sbin/mkfs.xfs`
 `----------------------------------------------------------------------------------------------`
-`Enter filesystem type (ext2 as default): ext4`
+`Enter filesystem type (ext2 as default): **ext4**`
 `Fast fill container`
 `0+0 записей получено`
 `0+0 записей отправлено`
  `скопировано 0 байт (0 B), 0,000205616 c, 0,0 kB/c`
-`Enter passphrase: `
+`**Enter passphrase:** `
 `Shreding [20M] space on [/tmp/Container1.dmc] ...   (please wait)`
 `Formatting cryptocontainer...`
 `mke2fs 1.42.12 (29-Aug-2014)`
