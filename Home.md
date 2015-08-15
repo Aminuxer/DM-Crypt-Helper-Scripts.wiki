@@ -29,7 +29,7 @@ Fast fill container
 0+0 записей получено
 0+0 записей отправлено
  скопировано 0 байт (0 B), 0,000205616 c, 0,0 kB/c
-**Enter passphrase:** 
+Enter passphrase:
 Shreding [20M] space on [/tmp/Container1.dmc] ...   (please wait)
 Formatting cryptocontainer...
 mke2fs 1.42.12 (29-Aug-2014)
