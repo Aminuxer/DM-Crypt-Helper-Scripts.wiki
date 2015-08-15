@@ -1,1 +1,1 @@
-Надо тут что-то написать =)
+[Amin 's Blog](https://aminux.wordpress.com/)
