@@ -48,9 +48,10 @@ Label :: [Container1.dmc] ; /tmp/Container1.dmc --> /media/My_Container ; [on /d
 
  
 ### Unmount container
-$ sudo /__dmc/_dmc.sh /tmp/Container1.dmc stop
- ----- Unmount CryptoContainer [/tmp/Container1.dmc] --------------------
------ Unmount CryptoContainer Complete ! ---------
+`$ sudo /__dmc/_dmc.sh /tmp/Container1.dmc stop`
+ `----- Unmount CryptoContainer [/tmp/Container1.dmc] --------------------`
+`----- Unmount CryptoContainer Complete ! ---------`
+
 
 ### Mount Container
 $ sudo /__dmc/_dmc.sh /tmp/Container1.dmc start
