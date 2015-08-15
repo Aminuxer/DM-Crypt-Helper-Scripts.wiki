@@ -1,7 +1,7 @@
 # Welcome to the DM-Crypt-Helper-Scripts !
 
 ### Create container
-$ sudo /__dmc/_dmc.sh /tmp/Container1.dmc create
+<pre>$ sudo /__dmc/_dmc.sh /tmp/Container1.dmc create
  
 ----- CREATE NEW CryptoContainer ---------------------
 You start to CREATE dm-crypt container. Continue (Yes/No)? **Yes**
@@ -44,7 +44,7 @@ Creating journal (1024 blocks): done
 Writing superblocks and filesystem accounting information: done
 
 Label :: [Container1.dmc] ; /tmp/Container1.dmc --> /media/My_Container ; [on /dev/loop1], SIZE: [20M]
------ New CryptoContainer mounted succesfully ! ---------
+----- New CryptoContainer mounted succesfully ! ---------</pre>
 
  
 ### Unmount container
@@ -54,9 +54,8 @@ Label :: [Container1.dmc] ; /tmp/Container1.dmc --> /media/My_Container ; [on /d
 
 
 ### Mount Container
-$ sudo /__dmc/_dmc.sh /tmp/Container1.dmc start
+<pre>$ sudo /__dmc/_dmc.sh /tmp/Container1.dmc start
 ----- Mount CryptoContainer [/tmp/Container1.dmc] ---------------------
 Enter passphrase: 
 Label :: [Container1.dmc] ; /tmp/Container1.dmc --> /media/My_Container ; [on /dev/loop1]
------ Mount CryptoContainer Complete ! ---------
-
+----- Mount CryptoContainer Complete ! ---------</pre>
